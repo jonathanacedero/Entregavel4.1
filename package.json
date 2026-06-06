@@ -1,0 +1,17 @@
+{
+  "name": "js-fstack",
+  "version": "1.0.0",
+  "description": "Observe o seguinte código:",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "extenso": "^2.1.0"
+  }
+}
